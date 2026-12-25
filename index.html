@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pourpo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/PourpoIcon.png">
+</head>
+
+<body>
+
+<div class="hero">
+
+    <div class="aurora-bg">
+        <i class="aurora a1"></i>
+        <i class="aurora a2"></i>
+        <i class="aurora a3"></i>
+        <i class="aurora a4"></i>
+        <i class="aurora a5"></i>
+    </div>
+
+<div class="top">
+    <img  class="logo"  src="images/Pourpo-Logo.png" alt="Pourpo Logo">
+    <h1>
+        POURPO
+    </h1>
+</div>
+
+<div class="mid">
+    <h2>
+        WELCOME
+    </h2>
+    <p>
+        Pourpo is a small game business.<br>
+        Nice to meet you.
+    </p>
+</div>
+
+</div>
+
+<section class="game-studio">
+    <h3>
+        Game Studio
+    </h3>
+    <p>
+        Your games:
+    </p>
+    <section class="games-list"></section>
+</section>
+
+<div class="platform">
+    <h3>
+        Platform
+    </h3>
+    <p>
+        You can also buy your games on 
+        <a href="https://nice-physician-9ae.notion.site/ZafiroStation-44182e3c2dea8097832aef6f42a18234?pvs=73"
+        target="_blank"
+        rel="noopener noreferrer">
+        ZafiroStation
+        </a> a private game store.
+    </p>
+</div>
+<div class="bottom">
+    <p>
+        © 2027 POURPO, all rights reserved.
+    </p>
+
+    <div class="social-icons">
+
+        <a href="mailto:pourpocorp@gmail.com">
+            <img class="icon email" src="images/StreamlineLogosEmailLogo.svg" alt="email">
+        </a>
+
+        <a href="https://www.youtube.com/@Pourpo"
+        target="_blank"
+        rel="noopener noreferrer">
+            <img class="icon youtube"
+                src="images/StreamlineLogosYoutubeClipLogo.svg"
+                alt="YouTube">
+        </a>
+
+        <a href="https://www.linkedin.com/company/pourpo/"
+        target="_blank"
+        rel="noopener noreferrer">
+            <img class="icon linkedin"
+                src="images/StreamlineLogosLinkedinLogoBlock.svg"
+                alt="LinkedIn">
+        </a>
+
+        <a href="https://x.com/Pourpo_"
+        target="_blank"
+        rel="noopener noreferrer">
+            <img class="icon twitter"
+                src="images/StreamlineLogosXTwitterLogoSolid.svg"
+                alt="X">
+        </a>
+    </div>
+    
+</div>
+
+<!-- Janela dos jogos -->
+<div class="game-modal" id="gameModal">
+
+    <div class="game-modal-content">
+
+        <button class="modal-close" id="modalClose" aria-label="Fechar">
+            &times;
+        </button>
+
+        <img class="game-cover" id="gameCover" src="" alt="">
+
+        <div class="game-info">
+
+        <span class="coming-soon" id="comingSoon">
+        Coming Soon
+        </span>
+
+        <h2 id="gameName"></h2>
+
+        <div class="game-platforms" id="gamePlatforms"></div>
+
+    </div>
+
+    </div>
+
+</div>
+
+<script src="games.js"></script>
+
+</body>
+</html>

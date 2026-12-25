@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad:wght@400;500;600;700&family=Bayon&family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.aurora-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    overflow: hidden;
+    z-index: -1;
+    background: radial-gradient(120% 130% at 50% 0%, #10131b 0%, #050505 70%);
+    --dur: 18s;
+}
+
+.aurora {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    mix-blend-mode: screen;
+    opacity: 0.3;
+    will-change: transform;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.top h1 {
+    font-family: 'Bayon', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.mid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    transform: translateY(-50px);
+
+}
+
+.mid h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.mid p{
+    font-family: 'Alfacad', sans-serif;
+    font-size: 18px;
+    margin-top: 2;
+    text-align: center;
+}
+
+.game-studio,
+.platform {
+    padding: 0 30px;
+}
+
+/* Alinhamento dos títulos */
+.game-studio h3,
+.platform h3 {
+    width: 160px;
+    flex-shrink: 0;
+}
+
+.game-studio {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    background-color: #A1A1A1;
+}
+
+.game-studio::before,
+.game-studio::after {
+    content: "";
+    position: absolute;
+    left: -22px;
+    background: linear-gradient(45deg, #3a3a3a, #757575);
+    transform: skewX(-25deg);
+}
+
+.game-studio::before {
+    width: 143px;
+    height: 100%;
+}
+
+.game-studio::after {
+    left: 123px;
+    width: 50px;
+    height: 100%;
+}
+
+
+.platform {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    background-color: #252830;
+}
+
+.platform::before,
+.platform::after {
+    content: "";
+    position: absolute;
+    left: -22px;
+    background: linear-gradient(45deg, #364c53, #6A99A8);
+    transform: skewX(-25deg);
+}
+
+.platform::before {
+    width: 143px;
+    height: 100%;
+}
+
+.platform::after {
+    left: 123px;
+    width: 50px;
+    height: 100%;
+}
+
+.game-studio h3,
+.game-studio p,
+.platform h3,
+.platform p {
+    position: relative;
+    z-index: 1;
+}
+
+/* Títulos */
+.game-studio h3,
+.platform h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+}
+
+/* Parágrafos */
+.game-studio p,
+.platform p {
+    font-family: 'Alfacad', sans-serif;
+    font-size: 16px;
+}
+
+/* Lista horizontal de jogos */
+.games-list {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 12px 4px;
+    position: relative;
+    z-index: 1;
+    scrollbar-width: thin;
+    scrollbar-color: #555 #A1A1A1;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Ícones individuais */
+.game-card {
+    flex: 0 0 auto;
+    width: 72px;
+    height: 72px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.game-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Links */
+a {
+    color: #00C0FF;
+    text-decoration: none;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    padding: 0 13px;
+}
+
+.bottom p {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: gray;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-left: auto;
+}
+
+.icon {
+    display: block;
+    height: auto;
+    filter: brightness(0) invert(0.5);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.icon:hover {
+    filter: brightness(0) invert(1);
+    transform: scale(1.15);
+}
+
+.email {
+    width: 25px;
+}
+
+.youtube {
+    width: 30px;
+}
+
+.linkedin {
+    width: 23px;
+}
+
+.twitter {
+    width: 20px;
+}
+
+.coming-soon {
+    display: none;
+    margin-bottom: 8px;
+
+    color: #00C0FF;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Fundo escuro da janela modal */
+.game-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.85);
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+/* Janela central */
+.game-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 750px;
+    background: #252830;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Imagem retangular do jogo */
+.game-cover {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+/* Botão de fechar */
+.modal-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Barra inferior */
+.game-info {
+    padding: 20px;
+    background: #252830;
+}
+
+.game-info h2 {
+    margin: 0 0 18px;
+    font-family: 'Inter', sans-serif;
+    font-size: 23px;
+}
+
+/* Opções de lojas */
+.game-platforms {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Links das lojas */
+.platform-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+/* Logos das lojas */
+.platform-option img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+
+    filter: brightness(0) invert(0.6);
+    transition: filter 0.2s ease;
+}
+
+.platform-option:hover img {
+    filter: brightness(0) invert(1);
+}
+
+/* Opções indisponíveis */
+.platform-soon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #888;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.platform-soon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    opacity: 0.4;
+}
