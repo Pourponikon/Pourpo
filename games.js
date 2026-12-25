@@ -9,7 +9,6 @@ const games = [
             /*
             {
                 name: "ZafiroStation",
-                logo: "images/ZafiroStationLogo.svg",
                 link: "https://app.notion.com/p/ZafiroStation-44182e3c2dea8097832aef6f42a18234"
             },
             */
